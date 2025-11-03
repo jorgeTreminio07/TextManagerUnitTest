@@ -1,0 +1,11 @@
+c:\Users\JET\Desktop\TextManager\TextManager\bin\Debug\net9.0\TextManager.deps.json
+c:\Users\JET\Desktop\TextManager\TextManager\bin\Debug\net9.0\TextManager.dll
+c:\Users\JET\Desktop\TextManager\TextManager\bin\Debug\net9.0\TextManager.pdb
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\TextManager.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\TextManager.AssemblyInfoInputs.cache
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\TextManager.AssemblyInfo.cs
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\TextManager.csproj.CoreCompileInputs.cache
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\TextManager.dll
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\refint\TextManager.dll
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\TextManager.pdb
+c:\Users\JET\Desktop\TextManager\TextManager\obj\Debug\net9.0\ref\TextManager.dll
